@@ -1,4 +1,4 @@
-# oxente-na-cozinha
+# oxente_na_cozinha
 
 🚀 Nome do Projeto:  Oxente na Cozinha
 
